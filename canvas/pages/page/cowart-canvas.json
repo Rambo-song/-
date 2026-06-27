@@ -1,0 +1,85 @@
+{
+  "schema": {
+    "schemaVersion": 2,
+    "sequences": {
+      "com.tldraw.store": 5,
+      "com.tldraw.asset": 1,
+      "com.tldraw.camera": 1,
+      "com.tldraw.document": 2,
+      "com.tldraw.instance": 26,
+      "com.tldraw.instance_page_state": 5,
+      "com.tldraw.page": 1,
+      "com.tldraw.instance_presence": 6,
+      "com.tldraw.pointer": 1,
+      "com.tldraw.shape": 4,
+      "com.tldraw.user": 1,
+      "com.tldraw.asset.image": 6,
+      "com.tldraw.asset.video": 5,
+      "com.tldraw.asset.bookmark": 2,
+      "com.tldraw.shape.arrow": 8,
+      "com.tldraw.shape.bookmark": 2,
+      "com.tldraw.shape.draw": 4,
+      "com.tldraw.shape.embed": 4,
+      "com.tldraw.shape.frame": 1,
+      "com.tldraw.shape.geo": 11,
+      "com.tldraw.shape.group": 0,
+      "com.tldraw.shape.highlight": 3,
+      "com.tldraw.shape.image": 5,
+      "com.tldraw.shape.line": 5,
+      "com.tldraw.shape.note": 12,
+      "com.tldraw.shape.text": 4,
+      "com.tldraw.shape.video": 4,
+      "com.tldraw.binding.arrow": 1
+    }
+  },
+  "store": {
+    "page:page": {
+      "meta": {},
+      "id": "page:page",
+      "name": "Page 1",
+      "index": "a1",
+      "typeName": "page"
+    },
+    "asset:longquan-sword-poster-20260627-0214": {
+      "meta": {},
+      "id": "asset:longquan-sword-poster-20260627-0214",
+      "type": "image",
+      "props": {
+        "w": 1024,
+        "h": 1536,
+        "name": "longquan-sword-poster-20260627-0214.png",
+        "isAnimated": false,
+        "mimeType": "image/png",
+        "src": "/page-assets/page/longquan-sword-poster-20260627-0214.png",
+        "fileSize": 2664983
+      },
+      "typeName": "asset"
+    },
+    "shape:longquan-sword-poster-20260627-0214": {
+      "id": "shape:longquan-sword-poster-20260627-0214",
+      "typeName": "shape",
+      "type": "image",
+      "x": 64,
+      "y": -456,
+      "rotation": 0,
+      "index": "a1",
+      "parentId": "page:page",
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {
+        "cowartGeneratedStandalone": true
+      },
+      "props": {
+        "w": 512,
+        "h": 768,
+        "playing": true,
+        "url": "",
+        "assetId": "asset:longquan-sword-poster-20260627-0214",
+        "crop": null,
+        "flipX": false,
+        "flipY": false,
+        "altText": "Longquan sword poster"
+      }
+    }
+  }
+}
