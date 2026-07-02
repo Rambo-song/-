@@ -117,7 +117,19 @@ function App() {
           <div className="section-label reveal"><span>01</span><p>ABOUT / 关于我</p></div>
           <div className="about-layout">
             <div className="portrait-wrap reveal">
-              <img src="/media/cai-yuanbo-editorial-v2.webp" alt="蔡渊博时装编辑风格个人照片" />
+              <div className="portrait-poster__meta portrait-poster__meta--top" aria-hidden="true">
+                <span>VISUAL</span><span>DESIGNER</span><span>2026</span>
+              </div>
+              <div className="portrait-poster__word portrait-poster__word--top" aria-hidden="true">
+                CREA<span>TIVE</span>
+              </div>
+              <img src="/media/cai-yuanbo-black-portrait.png" alt="蔡渊博黑色背景全身个人照片" />
+              <div className="portrait-poster__word portrait-poster__word--bottom" aria-hidden="true">
+                THINK<span>ER</span>
+              </div>
+              <div className="portrait-poster__meta portrait-poster__meta--bottom" aria-hidden="true">
+                <span>IDEAS INTO FORM</span><span>AI / BRAND / VISUAL</span>
+              </div>
               <span className="image-note">蔡渊博 / CAI YUANBO</span>
             </div>
             <div className="about-copy reveal">
